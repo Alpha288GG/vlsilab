@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor | SSCode VLSI Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SSCode <span>VLSI Lab</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="ai.html" class="active">AI Tutor</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-2">
+        <div class="text-center mb-2">
+            <h1>Your Personal VLSI Tutor</h1>
+            <p style="color: var(--text-light);">Ask anything about Verilog, CMOS, or Digital Design. Powered by Gemini.</p>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-history" id="chat-history">
+                <!-- Welcome Message -->
+                <div class="message ai">
+                    <div class="bubble">
+                        Namaste! I am your VLSI Tutor. How can I help you understand chip design today?
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Ask a question (e.g., 'Explain Setup Time')..." onkeypress="handleEnter(event)">
+                <button id="send-btn" class="btn btn-primary">Send</button>
+            </div>
+        </div>
+        
+        <div class="text-center mt-1">
+            <p style="font-size: 0.8rem; color: #999;">Note: AI can make mistakes. Always verify with textbooks.</p>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+    <script>
+        function handleEnter(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('send-btn').click();
+            }
+        }
+    </script>
+</body>
+</html>

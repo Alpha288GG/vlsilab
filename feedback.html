@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Feedback | SSCode VLSI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"> SSCode <span>VLSI Lab</span> </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="playground.html">Playground</a></li>
+          <li><a href="ai.html">AI Tutor</a></li>
+          <li><a href="feedback.html" class="active" style="color: var(--primary-color);">Feedback</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container mt-2">
+        <div class="page-header">
+            <h1>Community Voice</h1>
+            <p>Shape the future of this platform. Request features, report bugs, or vote on ideas.</p>
+        </div>
+
+        <div class="feedback-layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
+            
+            <!-- Left Column: Submit Form -->
+            <div class="feedback-form-container">
+                <div class="feedback-card">
+                    <h3 style="margin-bottom: 20px; color: var(--primary-color);">💡 Submit an Idea</h3>
+                    
+                    <div class="form-group">
+                        <label for="feedback-type">Type</label>
+                        <div class="select-wrapper">
+                            <select id="feedback-type" class="form-input">
+                                <option value="new_topic">Request New Topic</option>
+                                <option value="handwritten">Request Handwritten Notes</option>
+                                <option value="bug">Report a Bug</option>
+                                <option value="feature">New Feature Idea</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="feedback-msg">Your Message</label>
+                        <textarea id="feedback-msg" class="form-input" rows="5" placeholder="Describe your idea or issue clearly..."></textarea>
+                    </div>
+                    
+                    <button id="submit-feedback" class="btn btn-primary submit-btn">
+                        <span>Send Feedback</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">* You must be logged in to post.</p>
+                </div>
+            </div>
+
+            <!-- Right Column: Public Feed -->
+            <div class="feedback-feed-container">
+                <h3 style="margin-bottom: 20px;">📢 What Others Are Saying</h3>
+                <div id="feedback-list" class="feedback-list">
+                    <div class="loading-spinner"></div> Loading community requests...
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

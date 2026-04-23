@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic Details | SSCode VLSI Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SSCode <span>VLSI Lab</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="learn.html" class="active">Learn</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="ai.html">AI Tutor</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="topic-header text-center">
+        <div class="container">
+            <h1 id="topic-title">Loading Topic...</h1> <!-- Dynamic -->
+            <p id="topic-desc" style="max-width: 600px; margin: 10px auto; color: var(--text-light);">...</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Main Explanation -->
+        <section class="content-section">
+            <h2>Overview</h2>
+            <p id="topic-explanation">Loading content...</p>
+            
+            <!-- Dynamic Diagram Container -->
+            <div id="topic-diagram" class="diagram-container" style="text-align: center; margin-bottom: 20px; min-height: 200px; display: none;">
+                <!-- Image will be injected here via app.js -->
+            </div>
+        </section>
+
+        <!-- Key Points -->
+        <section class="content-section">
+            <h2>Key Points</h2>
+            <ul class="bullet-list" id="topic-points">
+                <!-- Dynamic Items -->
+            </ul>
+        </section>
+
+        <!-- Real World Use Case -->
+        <section class="content-section" style="border-left: 5px solid var(--primary-color);">
+            <h2>Real-World Use Case</h2>
+            <p id="topic-usecase">...</p>
+        </section>
+
+        <div class="text-center mb-2">
+            <a href="learn.html" class="btn btn-outline">← Back to Topics</a>
+        </div>
+    </div>
+
+    <!-- We need the data script before the main app script if we want to separate them, 
+         but I'll put everything in app.js for simplicity as requested. -->
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script type="module" src="app.js"></script>
+    <script>
+        // Inline init calling the function from app.js
+        document.addEventListener('DOMContentLoaded', () => {
+            if(window.loadTopicData) window.loadTopicData();
+        });
+    </script>
+</body>
+</html>

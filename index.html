@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SSCode VLSI Lab | Learn VLSI Design</title>
+    <meta
+      name="description"
+      content="A free platform for Indian engineering students to learn VLSI and Verilog."
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icons (Optional, using text for now or could add FontAwesome later if needed) -->
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"> SSCode <span>VLSI Lab</span> </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="playground.html">Playground</a></li>
+          <li><a href="ai.html">AI Tutor</a></li>
+          <li><a href="feedback.html" style="color: var(--primary-color);">Feedback</a></li>
+          <!-- Resources link can stay dead for Phase-1 or link to learn.html -->
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1>Learn VLSI + Code <br />Verilog Online</h1>
+        <p>
+          A free platform for Indian engineering students. Master Digital
+          Design, CMOS, and RTL coding with interactive tools.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="learn.html" class="btn btn-primary">Start Learning</a>
+          <a href="playground.html" class="btn btn-outline">Open Playground</a>
+          <a href="feedback.html" class="btn btn-outline" style="border-style: dashed;">Give Feedback</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features / Value Prop (Optional but good for landing) -->
+    <section class="container mb-2">
+      <div class="text-center">
+        <h2 style="margin-bottom: 30px; font-size: 2rem; font-weight: 700;">Why Learn Here?</h2>
+      </div>
+      <div class="grid-container">
+        <div class="card text-center">
+          <img src="assets/images/chip_icon.png" alt="Simple Concept Icon" class="card-icon" style="margin: 0 auto 20px auto;">
+          <h3>Simple Explanations</h3>
+          <p>
+            Concepts explained in simple English, perfect for exam prep and
+            interviews.
+          </p>
+        </div>
+        <div class="card text-center">
+          <img src="assets/images/processor_icon.png" alt="Browser IDE Icon" class="card-icon" style="margin: 0 auto 20px auto;">
+          <h3>Browser-Based IDE</h3>
+          <p>Pure replacement of Quartus Prime and Vivado. Run Verilog code instantly.</p>
+        </div>
+        <div class="card text-center">
+          <!-- Reusing chip icon or processor icon as placeholder since hero/microcontroller gen failed, or I can use a generic placeholder style if image missing.
+                     I will use processor icon again but maybe styled differently or just the same for now to ensure visual consistency. -->
+          <img src="assets/images/chip_icon.png" alt="AI Tutor Icon" class="card-icon" style="margin: 0 auto 20px auto; filter: hue-rotate(90deg);">
+          <h3>AI Assistant</h3>
+          <p>Stuck? Ask our AI Tutor for instant help 24/7.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      style="
+        text-align: center;
+        padding: 40px;
+        color: var(--text-light);
+        border-top: 1px solid var(--border-color);
+      "
+    >
+      <p>&copy; 2026 SSCode VLSI Lab. Built for Students.</p>
+    </footer>
+
+    <!-- JS -->
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

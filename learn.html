@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub | SSCode VLSI Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SSCode <span>VLSI Lab</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="learn.html" class="active">Learn</a></li>
+                <li><a href="playground.html">Playground</a></li>
+                <li><a href="ai.html">AI Tutor</a></li>
+                <li><a href="feedback.html" style="color: var(--primary-color);">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-2">
+        <div class="page-header">
+        <h1>VLSI Learning Hub</h1>
+        <p>Master concepts with notes curated from the Open Source Community.</p>
+        
+        <div class="search-container" style="max-width: 600px; margin: 20px auto; display: flex; gap: 10px;">
+            <input type="text" id="topic-search" placeholder="Search any topic (e.g., 'FSM', 'Clock Domain Crossing')..." class="form-input" style="flex: 1;">
+            <button id="search-btn" class="btn btn-primary">Search</button>
+        </div>
+    </div>
+
+        <div class="grid-container" id="topics-grid">
+            <!-- Topics will be injected here? 
+                 Actually, simpler to hardcode them for SEO/Cleanliness unless using a JS framework.
+                 I'll hardcode the cards to keep it "Simple HTML/CSS" as much as possible 
+                 but use JS to handle the clicks if I want to pass data, 
+                 OR just use ?topic=slug.
+            -->
+
+            <!-- Card 1 -->
+            <div class="card">
+                <h3>Digital Design Basics</h3>
+                <p>Boolean algebra, logic gates, and Karnaugh maps. The foundation of everything.</p>
+                <a href="topic.html?id=digital-basics" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <h3>CMOS Inverter</h3>
+                <p>Understanding the building block of digital circuits. Voltage transfer characteristics.</p>
+                <a href="topic.html?id=cmos-inverter" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <h3>MOSFET Working</h3>
+                <p>How NMOS and PMOS transistors work as switches in a circuit.</p>
+                <a href="topic.html?id=mosfet-working" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <h3>VLSI Design Flow</h3>
+                <p>The complete journey from specifications to the final chip (IVLC).</p>
+                <a href="topic.html?id=vlsi-flow" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <h3>RTL to Layout</h3>
+                <p>Synthesis, Floorplanning, Placement, and Routing explained.</p>
+                <a href="topic.html?id=rtl-layout" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+             <!-- Card 6 -->
+             <div class="card">
+                <h3>Timing Analysis</h3>
+                <p>Setup time, Hold time, and propagation delays. Static Timing Analysis (STA).</p>
+                <a href="topic.html?id=timing-analysis" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="card">
+                <h3>FPGA vs ASIC</h3>
+                <p>Field Programmable Gate Arrays vs Application Specific Integrated Circuits.</p>
+                <a href="topic.html?id=fpga-asic" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="card">
+                <h3>Standard Cell Concept</h3>
+                <p>How pre-designed logic gates are used to build complex chips.</p>
+                <a href="topic.html?id=standard-cell" class="btn btn-secondary text-center">Read Topic</a>
+            </div>
+
+        </div>
+        <!-- Feedback section moved to feedback.html -->
+
+    </div>
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Main Logic -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>

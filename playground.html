@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verilog Playground | SSCode VLSI Lab</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- CodeMirror CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/dracula.min.css"> <!-- Dark theme for code is standard -->
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SSCode <span>VLSI Lab</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="playground.html" class="active">Playground</a></li>
+                <li><a href="ai.html">AI Tutor</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+            <h1>Verilog Playground</h1>
+            <div>
+                <button id="run-btn" class="btn btn-primary">▶ Run Simulation</button>
+                <button id="save-btn" class="btn btn-outline" style="margin-left: 10px;">Save Code</button>
+            </div>
+        </div>
+
+        <div class="editor-container">
+            <!-- Code Editor -->
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <span>design.v</span>
+                    <span style="font-size: 0.8rem; color: #666;">Verilog HDL</span>
+                </div>
+                <div class="code-area">
+                    <textarea id="code-editor">
+module hello_world;
+  initial begin
+    $display("Hello, World!");
+    $display("Welcome to SSCode VLSI Lab");
+    #10;
+    $finish;
+  end
+endmodule
+                    </textarea>
+                </div>
+            </div>
+
+            <!-- Output Console -->
+            <div class="output-panel">
+                <div class="panel-header">
+                    <span>Simulation Output</span>
+                    <button class="btn-outline" onclick="document.getElementById('console-output').innerText = '';" style="padding: 2px 8px; font-size: 0.7rem;">Clear</button>
+                </div>
+                <div id="console-output" class="console-output">// Click Run to see output...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CodeMirror JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/verilog/verilog.min.js"></script>
+    
+    <script src="firebase.js" type="module"></script>
+    <script type="module" src="app.js"></script>
+    <script>
+        // Initialize CodeMirror manually in the HTML script block or in app.js
+        // references are usually easier here if we aren't using a bundler
+        var editor = CodeMirror.fromTextArea(document.getElementById("code-editor"), {
+            lineNumbers: true,
+            mode: "verilog",
+            theme: "dracula",
+            indentUnit: 4
+        });
+        
+        // Expose editor to global scope so app.js can access it
+        window.myEditor = editor;
+    </script>
+</body>
+</html>
